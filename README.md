@@ -158,9 +158,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # v0.1.1. Pin third-party actions to a full commit SHA, not a tag:
+      # v0.1.2. Pin third-party actions to a full commit SHA, not a tag:
       # a SHA cannot be moved under you.
-      - uses: indierob/production-guard@7022a826d3d09f2785a5310496aef53c6934631c
+      - uses: indierob/production-guard@b996ffa62362fc7e10b9f0f2f723786fa66102d8
         with:
           path: .
 ```
