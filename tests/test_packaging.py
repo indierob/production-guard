@@ -46,7 +46,7 @@ def test_versions_agree():
     readme = (ROOT / "README.md").read_text()
     for pinned in re.findall(r"fastapi-production-guard[@=]=?(\d+\.\d+\.\d+)", readme):
         assert pinned == __version__, "README pins an old version"
-    for pinned in re.findall(r"webrot9/production-guard@v(\d+\.\d+\.\d+)", readme):
+    for pinned in re.findall(r"indierob/production-guard@v(\d+\.\d+\.\d+)", readme):
         assert pinned == __version__
 
 

@@ -13,7 +13,7 @@ from fastapi_production_guard.scan import ScanResult
 
 # The rule documents ship inside the skill, so an agent reads the same text
 # offline that a person reads on GitHub.
-DOCS = "https://github.com/webrot9/production-guard/blob/main/skills/fastapi-production-guard/references"
+DOCS = "https://github.com/indierob/production-guard/blob/main/skills/fastapi-production-guard/references"
 
 
 def rule_url(rule: str) -> str:
@@ -224,7 +224,7 @@ def to_sarif(result: ScanResult, threshold: Confidence) -> str:
                     "driver": {
                         "name": "fastapi-production-guard",
                         "version": __version__,
-                        "informationUri": "https://github.com/webrot9/production-guard",
+                        "informationUri": "https://github.com/indierob/production-guard",
                         "rules": rules,
                     }
                 },

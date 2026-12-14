@@ -37,13 +37,13 @@ behaviour.
 As an agent skill (Claude Code, Codex, Cursor, and others):
 
 ```bash
-npx skills add webrot9/production-guard
+npx skills add indierob/production-guard
 ```
 
 As a Claude Code plugin:
 
 ```text
-/plugin marketplace add webrot9/production-guard
+/plugin marketplace add indierob/production-guard
 /plugin install fastapi-production-guard@fastapi-production-guard
 ```
 
@@ -160,7 +160,7 @@ jobs:
       - uses: actions/checkout@v4
       # v0.1.1. Pin third-party actions to a full commit SHA, not a tag:
       # a SHA cannot be moved under you.
-      - uses: webrot9/production-guard@7022a826d3d09f2785a5310496aef53c6934631c
+      - uses: indierob/production-guard@7022a826d3d09f2785a5310496aef53c6934631c
         with:
           path: .
 ```

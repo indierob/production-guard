@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name            = "fastapi-production-guard"
-version         = "0.1.1"
+version         = "0.1.2"
 description     = "Three executed checks for FastAPI apps: resource ownership (IDOR), webhook idempotency and credit-consumption races."
 readme          = "README.md"
 license         = "MIT"
@@ -30,9 +30,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage      = "https://github.com/webrot9/production-guard"
-Documentation = "https://github.com/webrot9/production-guard#readme"
-Issues        = "https://github.com/webrot9/production-guard/issues"
+Homepage      = "https://github.com/indierob/production-guard"
+Documentation = "https://github.com/indierob/production-guard#readme"
+Issues        = "https://github.com/indierob/production-guard/issues"
 
 [project.scripts]
 fastapi-production-guard = "fastapi_production_guard.cli:main"

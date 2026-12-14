@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.2
+
+The repository moved from `webrot9/production-guard` to
+`indierob/production-guard`. Old links redirect, but nothing should depend
+on that.
+
+- The PyPI project links, the Claude Code plugin and marketplace manifests,
+  and the install commands in the README name `indierob/production-guard`.
+- `scan`: the rule document linked from each finding (`docs:` in the text
+  report, `docs` in JSON, `helpUri` in SARIF) and the SARIF
+  `informationUri` point at the new repository.
+
+No check changes: a scan or a probe that passed on 0.1.1 passes on 0.1.2.
+
 ## 0.1.1
 
 Fixes from a third-party security audit of 0.1.0. Nothing changes for a

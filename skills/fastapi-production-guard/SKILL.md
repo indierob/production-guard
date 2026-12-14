@@ -4,7 +4,7 @@ description: Runs three executed checks on a FastAPI codebase and fixes what the
 license: MIT
 compatibility: Needs python3 (3.11 or newer) on PATH. The scanner reads local files only and makes no network request; probes send requests only to the base_url in the probe file the user provides.
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
   short-description: Executed IDOR, webhook-idempotency and credit-race checks for FastAPI
 ---
 

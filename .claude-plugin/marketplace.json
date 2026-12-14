@@ -3,7 +3,7 @@
   "description": "FastAPI Production Guard: executed IDOR, webhook-idempotency and credit-race checks for FastAPI codebases.",
   "owner": {
     "name": "Roberto Capobianco",
-    "url": "https://github.com/webrot9"
+    "url": "https://github.com/indierob"
   },
   "plugins": [
     {
